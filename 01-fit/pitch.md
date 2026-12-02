@@ -37,11 +37,12 @@ Data room: the parent company's financials only.
 4) The memo is routed to Priya, who reviews it and checks the data.
 5) If the data or memo needs updating, Priya puts in a request in the system. The system pulls the data, regenerates the memo and sends it back to Priya for review.
 6) Once Priya is satisfied, the memo goes to Elena for screening.
-     6a. If screening does not pass, the memo goes back to Priya with Elena's remarks. The system drafts an updated memo and a summary of what changed, with each change tied to the remark it answers. Priya reviews the memo with remarks, the updated memo and the summary side by side.
-            - If she accepts the proposed memo, it goes back to Elena for screening.
-            - If she rejects it, she gives her input in the system, and step 5 repeats until she is satisfied before the memo returns to Elena.
-      This loop continues until Elena passes the memo.
-      6b. If screening passes, Priya signs and approves the memo, and it is routed to get a committee slot.
+   - 6a. If screening does not pass, the memo goes back to Priya with Elena's remarks. The system drafts an updated memo and a summary of what changed, with each change tied to the remark it answers. Priya reviews the memo with remarks, the updated memo and the summary side by side.
+     - If she accepts the proposed memo, it goes back to Elena for screening.
+     - If she rejects it, she gives her input in the system, and step 5 repeats until she is satisfied before the memo returns to Elena.
+
+     This loop continues until Elena passes the memo.
+   - 6b. If screening passes, Priya signs and approves the memo, and it is routed to get a committee slot.
 7) Dana receives the memo and the system suggests available committee slots. Dana approves the slot.
 
 ```mermaid
