@@ -12,67 +12,56 @@ We will focus on the missing source documents first at they account for 14 out o
 
 ## 2. How the work is done today
 
-The work: Marcus emails a request. Priya, the owner in Atlas, tells Dana what kind of request it is and pulls the file together from Atlas, the ledger and Vault. Screening runs through Northline. Priya drafts the memo from last year's. Elena reviews it, Dana gives it a committee slot, and Priya signs what goes to committee.
+The process:
+- A file comes onto the desk.
+- The relationship manager and the analysts build it.
+- Compliance checks it.
+- It either goes through or comes back to be fixed.
 
-Who touches it:
-Priya does the legwork and signs.
-Elena clears screening, only in Northline, and sends back memos that break policy.
-Dana owns the committee slot.
-Marcus holds the missing subsidiary pack.
-Lina waved the screening hit through and, according to Priya, owns 30% of Ortega Freight.
+Who touches a file:
+- The relationship manager builds the file. On Harbor & Co, that's Priya Shah.
+- Sam Okonkwo's analysts build the file with the relationship manager.
+- Compliance checks the file and sends it back when something is wrong.
+- Sam Okonkwo runs the onboarding operations desk.
 
-Which system holds what:
-Atlas: who owns the file.
-Ledger: facility history (FAC-1844).
-Vault: the agreement and last year's pack. The 2024 waiver letter is filed under the old name, Harbor Logistics.
-Northline: screening case NS-4491, still at review.
-Email: $600k of the increase earmarked for Ortega Freight.
-Data room: the parent company's financials only.
+What a file holds:
+- source documents
+- a Vault record filed under a legal entity
+- a Screen status
+- a declared use of proceeds
 
 ## 3. A rough system sketch
 
-1) A stakeholder requests a memo. The request notifies Priya, who owns the data, and Dana, who owns committee management, so Dana knows a committee slot may be needed.
-2) The system pulls data from Atlas, the ledger and the Vault.
-3) The system puts together a memo from that data.
-4) The memo is routed to Priya, who reviews it and checks the data.
-5) If the data or memo needs updating, Priya puts in a request in the system. The system pulls the data, regenerates the memo and sends it back to Priya for review.
-6) Once Priya is satisfied, the memo goes to Elena for screening.
-   - 6a. If screening does not pass, the memo goes back to Priya with Elena's remarks. The system drafts an updated memo and a summary of what changed, with each change tied to the remark it answers. Priya reviews the memo with remarks, the updated memo and the summary side by side.
-     - If she accepts the proposed memo, it goes back to Elena for screening.
-     - If she rejects it, she gives her input in the system, and step 5 repeats until she is satisfied before the memo returns to Elena.
+1) A stakeholder requests a memo/analysis through the relationship manager. The relationship manager and/or data analyst builds the memo/analysis/file
+2) The memo/analysis is built from the following sources:
+- source documents
+- a Vault record filed under a legal entity
+- a Screen status
+- a declared use of proceeds
+3) The memo/analysis/file is sent to compliance to check its accuracy. It either gets sent to the the desk (approved by compliance) or sent back to the relationship manager/analyst if rejected for updates.
+4) Sam Okonkwo runs the onboarding operations desk
 
-     This loop continues until Elena passes the memo.
-   - 6b. If screening passes, Priya signs and approves the memo, and it is routed to get a committee slot.
-7) Dana receives the memo and the system suggests available committee slots. Dana approves the slot.
 
 ```mermaid
 flowchart TD
-    A["1. Stakeholder requests a memo"] --> N1["Priya notified: data owner"]
-    A --> N2["Dana notified: a committee slot may be needed"]
-    N1 --> B["2. System pulls data from Atlas, the ledger and the Vault"]
-    B --> C["3. System puts together the memo"]
-    C --> D["4. Priya reviews the memo and checks the data"]
-    D --> E{"5. Data or memo needs updating?"}
-    E -- Yes --> F["Priya puts in a request in the system"]
-    F --> G["System pulls the data and regenerates the memo"]
-    G --> D
-    E -- No --> H["6. Elena screens the memo"]
-    H --> I{"Screening passes?"}
-    I -- "No (6a)" --> J["Memo sent back to Priya with Elena's remarks"]
-    J --> K["System drafts an updated memo and a summary of what changed, each change tied to Elena's remark"]
-    K --> Q["Priya reviews side by side: memo with remarks, updated memo, change summary"]
-    Q --> R{"Priya accepts the proposed memo?"}
-    R -- Yes --> H
-    R -- No --> F
-    I -- "Yes (6b)" --> L["Priya signs and approves the memo"]
-    L --> M["Memo routed to get a committee slot"]
-    M --> O["7. Dana receives the memo, system suggests available slots"]
-    O --> P["Dana approves the committee slot"]
+    S[Stakeholder] -->|Requests memo or analysis| RM[Relationship manager]
+    RM --> BUILD[Relationship manager and/or data analyst<br/>builds the memo, analysis or file]
 
-    classDef system fill:#eeeeee,stroke:#666,color:#000
-    classDef human fill:#dbeafe,stroke:#1d4ed8,color:#000
-    class B,C,G,K,M,O system
-    class A,N1,N2,D,F,H,J,L,P,Q,R human
+    subgraph Sources[Inputs]
+        D1[Source documents]
+        D2[Vault record filed under a legal entity]
+        D3[Screen status]
+        D4[Declared use of proceeds]
+    end
+
+    D1 --> BUILD
+    D2 --> BUILD
+    D3 --> BUILD
+    D4 --> BUILD
+
+    BUILD -->|Sent for accuracy check| C{Compliance review}
+    C -->|Rejected: needs updates| BUILD
+    C -->|Approved| DESK[Onboarding operations desk<br/>run by Sam Okonkwo]
 ```
 
 ## 4. How we will know it works
