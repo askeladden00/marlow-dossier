@@ -82,7 +82,7 @@ My sketch skipped Ledger and treated Vault as automatic
 | 16. Read the financials footnotes | Automate | AI Agent can look for specific footnotes |
 | 17. Search Vault for Harbor Components | Automate | Data retrieval should be automated |
 | 18. Email Marcus for the subsidiary pack | Human | Review and request for documents should have human in the loop |
-| 19. Copy last year's memo into the draft | Automate | Repetitive tasks should be automated |
+| 19. Copy last year's memo into the draft | Delete | Nothing lost |
 | 20. Recheck Screen | Automate | Use business rules for checks |
 | 21. Recheck Vault for the subsidiary pack | Automate | Use business rules for checks |
 | 22. Check the committee calendar | Automate | Use business rules to check for open slots |
@@ -103,11 +103,27 @@ My sketch skipped Ledger and treated Vault as automatic
 
 A tick means the step scores high on that question.
 
-_____
+| Step | How often | What it costs today | How easily it’s fixed | Can you read the data | Who would use it | Highs |
+|---|---|---|---|---|---|---|
+| 2. Tell Dana the request type |  |  |  |  |  | 0 |
+| 3. Read the Atlas record | ✓ |  |  | ✓ |  | 2 |
+| 4. Reread the email for the payee |  | ✓ |  |  |  | 1 |
+| 5. Check the Ledger covenant flag |  |  |  |  |  | 0 |
+| 6. Search Vault under Harbor & Co | ✓ |  |  | ✓ |  | 2 |
+| 8. Search Vault under Harbor Logistics | ✓ |  |  | ✓ |  | 2 |
+| 9. Open the Screen case | ✓ | ✓ |  |  |  | 2 |
+| 15. Link the earmark to Lina's stake | ✓ | ✓ |  |  |  | 2 |
+| 16. Read the financials footnotes |  |  |  |  |  | 0 |
+| 17. Search Vault for Harbor Components | ✓ | ✓ |  |  |  | 2 |
+| 20. Recheck Screen | ✓ |  |  |  |  | 1 |
+| 21. Recheck Vault for the subsidiary pack | ✓ | ✓ | ✓ |  |  | 3 |
+| 22. Check the committee calendar | ✓ | ✓ |  |  |  | 2 |
+| 26. File the subsidiary pack | ✓ |  |  |  |  | 1 |
+| 27. Complete the six pack sections | ✓ |  |  |  |  | 1 |
 
 ## The step to build first
 
-**Copy last year's memo into the draft**: Given that the data foundation needs upgrading and clean up, creating a template Memo is low risk and a low hanging fruit that will increase efficiency and turnaround time.
+**Recheck Vault for the subsidiary pack**: Fewer returns and shorter cycle time.
 
 ## Success agreement
 
