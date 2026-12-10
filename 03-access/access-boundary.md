@@ -179,9 +179,9 @@ P3 -.->|waiver in facility folder| V
 
 ### What I refined
 
-Step 16 needs to have the Mark changed from Automate to Human as financial notes can be unique and needs to be reason for decisions
-Step 22 needs to have the Mark changed from Automate to Human as the calendar cannot be automated
-Step 26 needs to have the Mark changed from Automate to Human as a person files the subsidiary pack
+- Step 16 needs to have the Mark changed from Automate to Human as financial notes can be unique and needs to be reason for decisions
+- Step 22 needs to have the Mark changed from Automate to Human as the calendar cannot be automated
+- Step 26 needs to have the Mark changed from Automate to Human as a person files the subsidiary pack
 
 ### After: my refined architecture
 
