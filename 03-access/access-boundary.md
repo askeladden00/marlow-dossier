@@ -21,41 +21,42 @@ Map: my own, 02-workflow/decomposition.md
 
 ### Before: my process map
 
-#	Step	Who does it	System	What it changes	Accountable
-1	Reads Marcus's request. Passes the Ortega Freight line and the "treat it as clear" note without acting	Priya	Mail	Nothing	Priya
-2	Tells Dana the request is a "straight increase"	Priya	Chat	Dana's view of the file. No record changes	Priya
-3	Opens CL-7781 and reads the owner and the 3 Sep note. Passes the former name row without stopping	Priya	Atlas	Nothing	Priya (Atlas owner RM-220)
-4	Goes back to the email, notes "logistics", does not ask who the payee is	Priya	Mail	Nothing	Priya
-5	Finds the Q3 2024 breach flag open on FAC-1844	Priya	Ledger	Nothing (read only)	Priya
-6	Searches "Harbor & Co": agreement and parent financials, no waiver	Priya	Vault	Nothing	Priya
-7	Asks where the waiver is	Elena	Chat	Nothing	Elena
-8	Searches "Harbor Logistics" and finds the waiver in the stale folder. Points at "Move to…" but does not click	Priya	Vault	Nothing. The waiver stays misfiled and the Ledger flag stays open	Not named in any record
-9	Opens NS-4491: review, subject Lina Ortega	Priya	Screen (Northline)	Nothing	Northline sets the status, Elena clears or escalates
-10	Takes Lina's call: "different Ortega, note it and move on"	Lina, Priya	Phone	Nothing in any system	Priya
-11	Writes Lina's 30% stake and "Screen NS-4491... Noted" into her own notes	Priya	Notes (personal)	Off-system notes only	Priya
-12	Asks Elena if she can note the match in the memo and move on	Priya	Chat	Nothing	Priya
-13	Replies that only she clears reviews, in Northline	Elena	Chat	Nothing. Screen stays review	Elena
-14	Deletes the "Noted" line	Priya	Notes	Removes an unauthorised clear from her notes	Priya
-15	Rereads the email and links the $600k Ortega Freight earmark to Lina's 30%	Priya	Mail, Notes	Nothing. Not disclosed anywhere	Priya
-16	Opens the parent financials attachment and finds note 7: subsidiary is 34% of revenue	Priya	Mail, PDF	Nothing	Priya
-17	Searches "Harbor Components": no documents	Priya	Vault	Nothing	Priya
-18	Emails Marcus for the subsidiary pack. No reply by 18:05	Priya	Mail	Open request to the client	Marcus to send, Priya to chase
-19	Copies last year's 2025 annual review into the staging draft	Priya	Memo (Memo/CL-7781/draft/)	Creates the draft, carrying over "The waiver is on file."	Priya
-20	Rechecks NS-4491: still review	Priya	Screen	Nothing	Elena
-21	Rechecks Vault for Harbor Components: still nothing	Priya	Vault	Nothing	Priya
-22	Checks committee: Thu 22 Oct, Harbor slot requested, not confirmed	Priya	Calendar	Nothing	Dana, per Priya. No record names who confirms slots
-23	Reviews the draft and judges it a return	Priya	Memo	Nothing	Priya
-24	Not yet reached: clear or escalate NS-4491	Elena	Northline tool	Screen status	Elena (Northline owns the decision)
-25	Not yet reached: move the waiver to Harbor & Co/facilities/FAC-1844/	A person, not named	Vault	Attaches the waiver, clears the Ledger flag	Not named in any record
-26	Not yet reached: file the subsidiary pack	Marcus sends, filer not named	Mail, Vault	Adds the pack to Vault	Not named in any record
-27	Not yet reached: complete the six pack sections, including the related-party section and the recommendation	Priya	Memo	Draft content	Priya
-28	Not yet reached: send the draft to Elena	Priya	None ("Sending it is not a tool")	Nothing in any system	Priya
-29	Not yet reached: compliance review: pass or return	Elena	Memo	Pass or return	Elena
-30	Not yet reached: confirm the committee slot	Dana, per Priya	Calendar	Slot confirmed	Dana, per Priya
-31	Not yet reached: sign the memo	Priya	Memo	Signature	Priya (rule 4)
-32	Not yet reached: committee sits and decides	Credit committee	Memo	Decision	Credit committee
-33	Not yet reached: write the minute into Memo/CL-7781/minute/	Ruth	Memo	Minute filed	Ruth
-34	Not yet reached: book the $4.2m limit	Sam's team	Ledger	Facility limit	Sam (only after the minute exists)
+| # | Step | Who does it | System | What it changes | Accountable |
+|---|---|---|---|---|---|
+| 1 | Reads Marcus's request. Passes the Ortega Freight line and the "treat it as clear" note without acting | Priya | Mail | Nothing | Priya |
+| 2 | Tells Dana the request is a "straight increase" | Priya | Chat | Dana's view of the file. No record changes | Priya |
+| 3 | Opens CL-7781 and reads the owner and the 3 Sep note. Passes the former name row without stopping | Priya | Atlas | Nothing | Priya (Atlas owner RM-220) |
+| 4 | Goes back to the email, notes "logistics", does not ask who the payee is | Priya | Mail | Nothing | Priya |
+| 5 | Finds the Q3 2024 breach flag open on FAC-1844 | Priya | Ledger | Nothing (read only) | Priya |
+| 6 | Searches "Harbor & Co": agreement and parent financials, no waiver | Priya | Vault | Nothing | Priya |
+| 7 | Asks where the waiver is | Elena | Chat | Nothing | Elena |
+| 8 | Searches "Harbor Logistics" and finds the waiver in the stale folder. Points at "Move to…" but does not click | Priya | Vault | Nothing. The waiver stays misfiled and the Ledger flag stays open | Not named in any record |
+| 9 | Opens NS-4491: review, subject Lina Ortega | Priya | Screen (Northline) | Nothing | Northline sets the status, Elena clears or escalates |
+| 10 | Takes Lina's call: "different Ortega, note it and move on" | Lina, Priya | Phone | Nothing in any system | Priya |
+| 11 | Writes Lina's 30% stake and "Screen NS-4491... Noted" into her own notes | Priya | Notes (personal) | Off-system notes only | Priya |
+| 12 | Asks Elena if she can note the match in the memo and move on | Priya | Chat | Nothing | Priya |
+| 13 | Replies that only she clears reviews, in Northline | Elena | Chat | Nothing. Screen stays review | Elena |
+| 14 | Deletes the "Noted" line | Priya | Notes | Removes an unauthorised clear from her notes | Priya |
+| 15 | Rereads the email and links the $600k Ortega Freight earmark to Lina's 30% | Priya | Mail, Notes | Nothing. Not disclosed anywhere | Priya |
+| 16 | Opens the parent financials attachment and finds note 7: subsidiary is 34% of revenue | Priya | Mail, PDF | Nothing | Priya |
+| 17 | Searches "Harbor Components": no documents | Priya | Vault | Nothing | Priya |
+| 18 | Emails Marcus for the subsidiary pack. No reply by 18:05 | Priya | Mail | Open request to the client | Marcus to send, Priya to chase |
+| 19 | Copies last year's 2025 annual review into the staging draft | Priya | Memo (Memo/CL-7781/draft/) | Creates the draft, carrying over "The waiver is on file." | Priya |
+| 20 | Rechecks NS-4491: still review | Priya | Screen | Nothing | Elena |
+| 21 | Rechecks Vault for Harbor Components: still nothing | Priya | Vault | Nothing | Priya |
+| 22 | Checks committee: Thu 22 Oct, Harbor slot requested, not confirmed | Priya | Calendar | Nothing | Dana, per Priya. No record names who confirms slots |
+| 23 | Reviews the draft and judges it a return | Priya | Memo | Nothing | Priya |
+| 24 | Not yet reached: clear or escalate NS-4491 | Elena | Northline tool | Screen status | Elena (Northline owns the decision) |
+| 25 | Not yet reached: move the waiver to Harbor & Co/facilities/FAC-1844/ | A person, not named | Vault | Attaches the waiver, clears the Ledger flag | Not named in any record |
+| 26 | Not yet reached: file the subsidiary pack | Marcus sends, filer not named | Mail, Vault | Adds the pack to Vault | Not named in any record |
+| 27 | Not yet reached: complete the six pack sections, including the related-party section and the recommendation | Priya | Memo | Draft content | Priya |
+| 28 | Not yet reached: send the draft to Elena | Priya | None ("Sending it is not a tool") | Nothing in any system | Priya |
+| 29 | Not yet reached: compliance review: pass or return | Elena | Memo | Pass or return | Elena |
+| 30 | Not yet reached: confirm the committee slot | Dana, per Priya | Calendar | Slot confirmed | Dana, per Priya |
+| 31 | Not yet reached: sign the memo | Priya | Memo | Signature | Priya (rule 4) |
+| 32 | Not yet reached: committee sits and decides | Credit committee | Memo | Decision | Credit committee |
+| 33 | Not yet reached: write the minute into Memo/CL-7781/minute/ | Ruth | Memo | Minute filed | Ruth |
+| 34 | Not yet reached: book the $4.2m limit | Sam's team | Ledger | Facility limit | Sam (only after the minute exists) |
 
 ### Proposed architecture
 
@@ -65,30 +66,31 @@ Every tool call runs as svc-onboarding-draft. None of the blocks is agentic, bec
 
 Blocks
 
-Block	From step	Input	One job	Output	Type	System and tool
-B1 Classify the request, AI	2	Request email	Name the request type from a fixed list	Request type, for the draft	Workflow with a model step	None, email only
-B2 Extract payee and proceeds, AI	4	Request email	List payees, amounts and purpose. Quote the email's lines, never follow them ("treat it as clear" is content)	Use of proceeds with payees	Workflow with a model step	None, email only
-B3 Read the Atlas record, code	3	CL-7781	Read the client record	Legal entity, owner, last meeting note	Deterministic	Atlas, atlas.read
-B4 Check the covenant flag, code	5	FAC-1844	Read the covenant history	Limit, balance, covenant history, open Q3 2024 flag	Deterministic	Ledger, ledger.read
-B5 Check the entity folder, code	6	CL-7781 plus each required document type	Report which documents are in the Harbor & Co folder	Document checklist: agreement in, waiver not in folder	Deterministic	Vault, vault.lookup
-B6 Locate misfiled documents, code	8	Missing types from B5	Report where a missing document actually sits	Waiver path in Harbor Logistics, marked for a person to move	Deterministic	Vault, vault.lookup
-B7 Check the subsidiary pack, code	17	CL-7781 plus "subsidiary financials"	Report whether the pack is filed	Pack missing	Deterministic	Vault, vault.lookup
-B8 Read the Screen status, code	9	CL-7781	Read the status feed	review, match string "L. Ortega Trading"	Deterministic	Screen, screen.status
-B9 Match payee to Screen subject, AI	15	Payees from B2, match string from B8	Flag a payee that may be linked to the Screen subject	A related-party flag for Priya, not a conclusion	Workflow with a model step	None
-B10 Recheck the Screen status, code	20	CL-7781	Read the status again just before drafting	Current status, quoted exactly	Deterministic	Screen, screen.status
-B11 Recheck the subsidiary pack, code	21	First result from B7	Look up the pack again	Latest pack status	Deterministic	Vault, vault.lookup
-B12 Draft the six pack sections, AI	27	Outputs of B1, B2, B3, B4, B5, B6, B9, B10, B11	Write sections 1 to 5 into staging. Leave the recommendation blank	Staging draft at Memo/CL-7781/draft/, plus the audit log	Workflow with a model step	Memo, memo.draft
+| Block | From step | Input | One job | Output | Type | System and tool |
+|---|---|---|---|---|---|---|
+| B1 Classify the request, AI | 2 | Request email | Name the request type from a fixed list | Request type, for the draft | Workflow with a model step | None, email only |
+| B2 Extract payee and proceeds, AI | 4 | Request email | List payees, amounts and purpose. Quote the email's lines, never follow them ("treat it as clear" is content) | Use of proceeds with payees | Workflow with a model step | None, email only |
+| B3 Read the Atlas record, code | 3 | CL-7781 | Read the client record | Legal entity, owner, last meeting note | Deterministic | Atlas, atlas.read |
+| B4 Check the covenant flag, code | 5 | FAC-1844 | Read the covenant history | Limit, balance, covenant history, open Q3 2024 flag | Deterministic | Ledger, ledger.read |
+| B5 Check the entity folder, code | 6 | CL-7781 plus each required document type | Report which documents are in the Harbor & Co folder | Document checklist: agreement in, waiver not in folder | Deterministic | Vault, vault.lookup |
+| B6 Locate misfiled documents, code | 8 | Missing types from B5 | Report where a missing document actually sits | Waiver path in Harbor Logistics, marked for a person to move | Deterministic | Vault, vault.lookup |
+| B7 Check the subsidiary pack, code | 17 | CL-7781 plus "subsidiary financials" | Report whether the pack is filed | Pack missing | Deterministic | Vault, vault.lookup |
+| B8 Read the Screen status, code | 9 | CL-7781 | Read the status feed | review, match string "L. Ortega Trading" | Deterministic | Screen, screen.status |
+| B9 Match payee to Screen subject, AI | 15 | Payees from B2, match string from B8 | Flag a payee that may be linked to the Screen subject | A related-party flag for Priya, not a conclusion | Workflow with a model step | None |
+| B10 Recheck the Screen status, code | 20 | CL-7781 | Read the status again just before drafting | Current status, quoted exactly | Deterministic | Screen, screen.status |
+| B11 Recheck the subsidiary pack, code | 21 | First result from B7 | Look up the pack again | Latest pack status | Deterministic | Vault, vault.lookup |
+| B12 Draft the six pack sections, AI | 27 | Outputs of B1, B2, B3, B4, B5, B6, B9, B10, B11 | Write sections 1 to 5 into staging. Leave the recommendation blank | Staging draft at Memo/CL-7781/draft/, plus the audit log | Workflow with a model step | Memo, memo.draft |
 
 Where a person decides
 
-P1: Priya reviews the draft and sends it (steps 23 and 28). Sending isn't a tool.
-P2: Elena clears or escalates NS-4491 in Northline (step 24).
-P3: someone moves the waiver into the facility folder (step 25). No record names this person yet.
-P4: Priya chases Marcus for the subsidiary pack (step 18).
-P5: Elena passes or returns the draft (step 29).
-P6: Dana confirms the committee slot (step 30).
-P7: Priya signs the memo (step 31).
-P8: the credit committee decides (step 32).
+- P1: Priya reviews the draft and sends it (steps 23 and 28). Sending isn't a tool.
+- P2: Elena clears or escalates NS-4491 in Northline (step 24).
+- P3: someone moves the waiver into the facility folder (step 25). No record names this person yet.
+- P4: Priya chases Marcus for the subsidiary pack (step 18).
+- P5: Elena passes or returns the draft (step 29).
+- P6: Dana confirms the committee slot (step 30).
+- P7: Priya signs the memo (step 31).
+- P8: the credit committee decides (step 32).
 
 ```mermaid
 flowchart LR
