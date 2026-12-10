@@ -79,13 +79,13 @@ My sketch skipped Ledger and treated Vault as automatic
 | 13. Elena replies she clears reviews | Delete | A runbook can be created so that everyone knows his/her roles |
 | 14. Delete the "Noted" line | Delete | Step not needed if a runbook exists |
 | 15. Link the earmark to Lina's stake | Automate | Automation is based on business rules |
-| 16. Read the financials footnotes | Automate | AI Agent can look for specific footnotes |
+| 16. Read the financials footnotes | Human | person needs to reason and make decisions |
 | 17. Search Vault for Harbor Components | Automate | Data retrieval should be automated |
 | 18. Email Marcus for the subsidiary pack | Human | Review and request for documents should have human in the loop |
 | 19. Copy last year's memo into the draft | Delete | Nothing lost |
 | 20. Recheck Screen | Automate | Use business rules for checks |
 | 21. Recheck Vault for the subsidiary pack | Automate | Use business rules for checks |
-| 22. Check the committee calendar | Automate | Use business rules to check for open slots |
+| 22. Check the committee calendar | Human | person checks and books the calendar appointment |
 | 23. Review the draft for readiness | Human | A person will review and approve the draft |
 | 24. Clear or escalate NS-4491 | Human | A person needs to approve/disapprove |
 | 25. Move the waiver to the Harbor & Co folder | Human | Sensitive documents need human touch |
@@ -111,11 +111,9 @@ My sketch skipped Ledger and treated Vault as automatic
 | 8. Search Vault under Harbor Logistics | ✓ |  |  | ✓ |  | 2 |
 | 9. Open the Screen case | ✓ | ✓ |  |  |  | 2 |
 | 15. Link the earmark to Lina's stake | ✓ | ✓ |  |  |  | 2 |
-| 16. Read the financials footnotes |  |  |  |  |  | 0 |
 | 17. Search Vault for Harbor Components | ✓ | ✓ |  |  |  | 2 |
 | 20. Recheck Screen | ✓ |  |  |  |  | 1 |
 | 21. Recheck Vault for the subsidiary pack | ✓ | ✓ | ✓ |  |  | 3 |
-| 22. Check the committee calendar | ✓ | ✓ |  |  |  | 2 |
 | 26. File the subsidiary pack | ✓ |  |  |  |  | 1 |
 | 27. Complete the six pack sections | ✓ |  |  |  |  | 1 |
 
