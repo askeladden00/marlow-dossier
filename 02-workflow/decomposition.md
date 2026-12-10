@@ -89,7 +89,7 @@ My sketch skipped Ledger and treated Vault as automatic
 | 23. Review the draft for readiness | Human | A person will review and approve the draft |
 | 24. Clear or escalate NS-4491 | Human | A person needs to approve/disapprove |
 | 25. Move the waiver to the Harbor & Co folder | Human | Sensitive documents need human touch |
-| 26. File the subsidiary pack | Automate | Repetitive steps should be automated |
+| 26. File the subsidiary pack | Human | the specific instructions says a person needs to file it |
 | 27. Complete the six pack sections | Automate | Deterministic tasks should be automated, especially pulling data |
 | 28. Send the draft to Elena | Human | Humans need to send and receive the draft for review and approval |
 | 29. Compliance review | Human | Human to review and approve/disapprove |
@@ -114,7 +114,6 @@ My sketch skipped Ledger and treated Vault as automatic
 | 17. Search Vault for Harbor Components | ✓ | ✓ |  |  |  | 2 |
 | 20. Recheck Screen | ✓ |  |  |  |  | 1 |
 | 21. Recheck Vault for the subsidiary pack | ✓ | ✓ | ✓ |  |  | 3 |
-| 26. File the subsidiary pack | ✓ |  |  |  |  | 1 |
 | 27. Complete the six pack sections | ✓ |  |  |  |  | 1 |
 
 _____
