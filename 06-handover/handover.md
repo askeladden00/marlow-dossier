@@ -9,7 +9,7 @@
 
 **Domain champion:** Priya Shah
 
-**Why these two:** Sam is the technical owner because his IT role aligns with maintaining the system, managing integrations, troubleshooting technical failures and coordinating incident recovery.
+**Why these two:** Sam is the technical owner because his role as onboarding operations lead aligns with maintaining the system, managing integrations, troubleshooting technical failures and coordinating incident recovery.
 
 Priya is the domain champion because she understands the end-to-end credit onboarding workflow, uses the AI-generated committee packs, and can train and support other analysts.
 
